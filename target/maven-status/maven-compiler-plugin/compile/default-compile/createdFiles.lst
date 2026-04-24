@@ -1,0 +1,5 @@
+com/tt/houses/servlet/BuyServlet.class
+com/tt/houses/servlet/SearchServlet.class
+com/tt/houses/dao/DatabaseManager.class
+com/tt/houses/dao/HouseDao.class
+com/tt/houses/model/House.class
